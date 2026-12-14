@@ -122,8 +122,8 @@ body.site-layout > main {
 :where(.site-layout) .btn--accent { background: var(--color-accent-deep); color: var(--color-white); }
 :where(.site-layout) .btn--accent:hover { background: var(--color-primary); }
 
-:where(.site-layout) .btn--orange { background: var(--color-orange); color: var(--color-white); }
-:where(.site-layout) .btn--orange:hover { background: #d9660f; }
+:where(.site-layout) .btn--orange { background: var(--color-orange-cta); color: var(--color-white); box-shadow: 0 8px 16px rgba(192, 86, 10, 0.24); }
+:where(.site-layout) .btn--orange:hover { background: #a84b08; }
 
 :where(.site-layout) .btn--outline {
   background: transparent;

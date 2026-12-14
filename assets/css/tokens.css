@@ -16,7 +16,7 @@
   /* Derivadas / utilitárias */
   --color-primary-dark: #20264a;
   --color-accent-dark:  #0f8a96;
-  --color-muted: #6b7280;
+  --color-muted: #656c7a; /* 4.8:1 até sobre --color-soft */
   --color-border: #e3e8ee;
   --color-footer-bg: #ffffff;
   --color-footer-muted: #D3DBE1;
@@ -145,7 +145,8 @@
 
   /* Cor de texto teal com contraste AA sobre branco (4.8:1). O teal da marca
      (#13A6B4, 2.9:1) fica para fundos, bordas e ícones. */
-  --color-accent-text: #0b7e8a;
+  --color-accent-text: #0a7884; /* teal da marca escurecido: 4.8:1 sobre --color-soft */
+  --color-orange-cta: #c0560a; /* laranja da marca (#F2791B) dá 2.8:1 com texto branco; este dá 4.6:1 */
   --color-line: #e3e8ee;
   --color-soft: #f4f6f9;
 }
