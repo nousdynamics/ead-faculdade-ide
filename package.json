@@ -23,7 +23,7 @@
     "deploy:preview": "npx vercel",
     "deploy:prod": "npx vercel --prod",
     "backup:supabase": "node scripts/backup-supabase.mjs",
-    "test": "node --test tests/",
+    "test": "node --test \"tests/**/*.test.mjs\"",
     "dev:backup": "node scripts/dev-from-backup.mjs"
   },
   "dependencies": {

@@ -10,7 +10,7 @@
     ["#courseGrid", ".course-card"],
     [".benefits", ".benefits__cell"],
     [".reviews-track", ".review-card"],
-    [".course-modules__grid", ".course-module"],
+    [".course-modules", ".course-modules__card"],
     [".course-audience__grid", ".course-audience__item"],
     [".testimonials-section__grid", ".testimonial-card"],
     [".course-faq__list", ".course-faq__item"],
