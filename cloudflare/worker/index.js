@@ -1,6 +1,7 @@
 import handler from "../../api/handler.js";
 import { setCloudflareBindings } from "../../lib/cloudflare/bindings.js";
 import { sanitizeMediaPath } from "../../lib/media-url.js";
+import { SECURITY_HEADERS } from "../../lib/security-headers.js";
 import { receiveVideoUpload, serveMedia } from "./media.js";
 import { runNodeHandler } from "./node-adapter.js";
 
@@ -14,12 +15,6 @@ const REDIRECTS = new Map([
   ],
 ]);
 
-const SECURITY_HEADERS = {
-  "X-Content-Type-Options": "nosniff",
-  "X-Frame-Options": "SAMEORIGIN",
-  "Referrer-Policy": "strict-origin-when-cross-origin",
-  "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
-};
 
 /** Traduz a URL pública para o caminho que o router espera, ou null se é asset estático. */
 function apiPathFor(pathname) {
