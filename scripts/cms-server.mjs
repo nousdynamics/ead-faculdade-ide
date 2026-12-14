@@ -402,8 +402,24 @@ const server = createServer(async (req, res) => {
 
   if (url.pathname.startsWith("/api/media/") && req.method === "GET") {
     const relativePath = url.pathname.replace(/^\/api\/media\//, "");
+    // O handler usa a API da Vercel (res.status); o http nativo não tem.
+    const mediaRes = {
+      statusCode: 200,
+      headers: {},
+      status(code) {
+        this.statusCode = code;
+        return this;
+      },
+      setHeader(key, value) {
+        this.headers[key] = value;
+      },
+      end(body) {
+        res.writeHead(this.statusCode, this.headers);
+        res.end(body);
+      },
+    };
     try {
-      await handleMediaFileRequest(req, res, relativePath);
+      await handleMediaFileRequest(req, mediaRes, relativePath);
     } catch (err) {
       return send(res, err.status || 500, { error: err.message });
     }

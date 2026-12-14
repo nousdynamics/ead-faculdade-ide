@@ -22,7 +22,9 @@
     "migrate:blob-media": "node scripts/migrate-blob-media.mjs",
     "deploy:preview": "npx vercel",
     "deploy:prod": "npx vercel --prod",
-    "backup:supabase": "node scripts/backup-supabase.mjs"
+    "backup:supabase": "node scripts/backup-supabase.mjs",
+    "test": "node --test tests/",
+    "dev:backup": "node scripts/dev-from-backup.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.8",

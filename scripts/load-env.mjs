@@ -6,8 +6,10 @@ const ROOT = join(fileURLToPath(new URL(".", import.meta.url)), "..");
 
 /**
  * Carrega .env e .env.local (local sobrescreve).
+ * Variável definida no shell vence os arquivos: `STORAGE_PROVIDER=local npm run dev` funciona.
  */
 export async function loadProjectEnv() {
+  const fromShell = new Set(Object.keys(process.env));
   // Vercel pull primeiro; .env / .env.local sobrescrevem (secrets locais).
   for (const file of [".env.vercel", ".env.vercel.production", ".env.vercel.dev", ".env", ".env.local"]) {
     try {
@@ -25,6 +27,7 @@ export async function loadProjectEnv() {
         ) {
           value = value.slice(1, -1);
         }
+        if (fromShell.has(key)) continue;
         process.env[key] = value;
       }
     } catch {

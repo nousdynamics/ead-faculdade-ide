@@ -28,3 +28,6 @@ build/
 
 # Gerado localmente pelo cms-server; em produção vem da API (lib/sitemap.js)
 /sitemap.xml
+
+# Cópia local de dados reais para dev (scripts/dev-from-backup.mjs)
+.dev-data/
