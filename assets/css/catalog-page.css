@@ -1,112 +1,86 @@
-/* Páginas de catálogo (/paginas-de-cursos) */
+/* Páginas de catálogo (/paginas-de-cursos e filtros por nível).
+   Autossuficiente: não depende do home.css. */
 
 .catalog-page__hero {
+  padding-block: var(--s-5) var(--s-6);
   background: var(--color-primary);
-  color: #fff;
-  padding: 2.5rem 0 2rem;
+  color: var(--color-white);
 }
 
+.catalog-page__hero .breadcrumb { margin-bottom: var(--s-3); }
+.breadcrumb--light ol { color: rgba(255, 255, 255, 0.72); }
+.breadcrumb--light li + li::before { color: rgba(255, 255, 255, 0.32); }
+.breadcrumb--light a:hover { color: var(--color-white); }
+.breadcrumb--light [aria-current="page"] { color: var(--color-white); }
+
 .catalog-page__title {
-  margin: 0 0 0.75rem;
-  font-family: var(--font-heading);
-  font-size: clamp(1.75rem, 3.5vw, 2.25rem);
-  font-weight: var(--fw-title);
-  line-height: 1.15;
+  margin: 0 0 var(--s-1);
+  color: var(--color-white);
   text-wrap: balance;
 }
 
 .catalog-page__lead {
-  margin: 0;
-  max-width: 62ch;
-  font-size: 1rem;
-  line-height: 1.55;
-  color: rgba(255, 255, 255, 0.88);
+  max-width: var(--measure);
+  color: rgba(255, 255, 255, 0.84);
 }
 
 .catalog--page {
-  border-top: none;
-  padding-top: 2rem;
+  padding-block: var(--s-5) var(--section-y);
 }
 
-.catalog--page .catalog__intro {
-  max-width: 100%;
-  width: 100%;
-}
-
-.catalog--page .catalog__banner,
-.catalog--page .catalog__slideshow {
-  display: none;
-}
-
-/* Sem banner: filtros não sobrepõem o hero */
 .catalog--page .filters {
-  margin-top: 0;
-  max-width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-3);
+  padding: var(--s-3);
+  border: 1px solid var(--color-line);
+  border-radius: var(--r-2);
+  background: var(--color-white);
 }
 
-.catalog[data-prefilter-nivel] .field--nivel {
-  display: none;
+/* Nível já definido pela página: o campo some e sobram duas colunas */
+.catalog[data-prefilter-nivel] .field--nivel { display: none; }
+.catalog[data-prefilter-nivel] .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.catalog--page .field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  min-width: 0;
 }
 
-@media (max-width: 1024px) {
-  .catalog-page .catalog__layout {
-    padding-inline: var(--container-pad);
-  }
+.catalog--page .field label {
+  font-size: var(--fs-xs);
+  line-height: var(--lh-xs);
+  font-weight: var(--fw-medium);
+  color: var(--color-primary);
 }
+
+.catalog--page .course-grid { margin-top: var(--s-4); }
 
 @media (max-width: 767px) {
-  .catalog-page__hero {
-    padding: 1.75rem 0 1.25rem;
-  }
+  .catalog-page__hero { padding-block: var(--s-4); }
 
-  .catalog-page__hero .container {
-    padding-inline: var(--container-pad);
-  }
+  .catalog--page { padding-top: var(--s-3); }
 
-  .catalog-page__title {
-    font-size: clamp(1.35rem, 5.5vw, 1.75rem);
-  }
-
-  .catalog-page__lead {
-    font-size: 0.9375rem;
-    line-height: 1.45;
-  }
-
-  .catalog--page {
-    padding-top: 1.25rem;
-    padding-bottom: 2.5rem;
-  }
-
-  .catalog--page .catalog__layout {
-    padding-inline: var(--container-pad);
-    gap: 1.25rem;
-  }
-
-  .catalog--page .filters {
-    margin-top: 0;
-    padding: 1.125rem 1rem;
-    border-radius: 16px;
-    box-shadow: 0 8px 24px rgba(43, 50, 92, 0.1);
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .catalog--page .filters .field {
-    gap: 0.5rem;
-  }
-
-  .catalog--page .filters select {
-    min-height: 46px;
-    font-size: 0.875rem;
-  }
-
-  .catalog--page .course-grid {
+  /* Filtros compactos: a 1ª opção de cada select já diz o que ele filtra,
+     então o rótulo fica só para leitor de tela. */
+  .catalog--page .filters,
+  .catalog[data-prefilter-nivel] .filters {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-1);
     padding: 0;
+    border: 0;
   }
 
-  .catalog--page .course-grid__empty {
-    padding: 2rem 0.5rem;
-    font-size: 0.9375rem;
-    line-height: 1.45;
+  .catalog--page .field label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
+
+  .catalog--page .course-grid { margin-top: var(--s-3); }
 }

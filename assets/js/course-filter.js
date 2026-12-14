@@ -52,5 +52,7 @@
     apply();
   }
 
-  grid.addEventListener('catalog:ready', init);
+  // Cards vindos do servidor já estão no DOM; senão espera o catalog.js montar.
+  if (grid.dataset.ssr === 'true') init();
+  else grid.addEventListener('catalog:ready', init);
 })();

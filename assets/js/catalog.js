@@ -1,14 +1,11 @@
 // catalog.js — monta o grid de cursos a partir de /api/catalog.
-// Nas páginas de catálogo os cards já vêm no HTML (data-ssr): aí só liga os filtros.
+// Nas páginas de catálogo os cards já vêm no HTML (data-ssr): aqui não faz nada.
 // Marcação do card espelha lib/course-card.js — mudar os dois juntos.
 (function () {
   var grid = document.getElementById("courseGrid");
   if (!grid) return;
 
-  if (grid.dataset.ssr === "true") {
-    grid.dispatchEvent(new CustomEvent("catalog:ready"));
-    return;
-  }
+  if (grid.dataset.ssr === "true") return; // course-filter.js liga os filtros sozinho
 
   var catalogSection = grid.closest(".catalog");
   var prefilterNivel = catalogSection && catalogSection.dataset.prefilterNivel;
