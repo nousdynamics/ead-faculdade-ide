@@ -1,12 +1,14 @@
 /**
- * Gera as páginas estáticas de Termos de Uso e Política de Privacidade
- * usando o layout compartilhado do site (header/footer).
+ * Gera as páginas estáticas de Termos de Uso e Política de Privacidade,
+ * e o 404.html (rota desconhecida na Vercel e no Worker), usando o layout
+ * compartilhado do site (header/footer).
  *
  * Uso: node scripts/generate-legal-pages.mjs
  */
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
+  render404Page,
   renderDocumentHead,
   renderFooter,
   renderGtmBody,
@@ -161,3 +163,6 @@ for (const page of PAGES) {
   await writeFile(join(dir, "index.html"), page.html, "utf8");
   console.log(`✓ ${page.dir}/index.html`);
 }
+
+await writeFile(join(process.cwd(), "404.html"), render404Page(), "utf8");
+console.log("✓ 404.html");
