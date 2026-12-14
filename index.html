@@ -2,26 +2,15 @@
 <html lang="pt-BR" prefix="og: https://ogp.me/ns#">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="preconnect" href="https://www.googletagmanager.com">
-  <link rel="dns-prefetch" href="//www.googletagmanager.com">
-  <link rel="preload" href="https://www.googletagmanager.com/gtm.js?id=GTM-WCSJXXTX" as="script" fetchpriority="high">
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-WCSJXXTX');</script>
-  <!-- End Google Tag Manager -->
-  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/Gotham-Book.woff2" crossorigin>
-  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/Gotham-Medium.woff2" crossorigin>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pós-Graduação EAD | Faculdade IDE — Aulas ao Vivo</title>
   <meta name="description" content="Pós-graduação e graduação EAD com aulas ao vivo, corpo docente de referência e certificado reconhecido pelo MEC. Inscreva-se na Faculdade IDE.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://ead.faculdadeide.edu.br/">
+  <meta name="theme-color" content="#2B325C">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Ead Faculdade IDE">
+  <meta property="og:site_name" content="Faculdade IDE EAD">
   <meta property="og:title" content="Pós-Graduação EAD | Faculdade IDE — Aulas ao Vivo">
   <meta property="og:description" content="Pós-graduação e graduação EAD com aulas ao vivo, corpo docente de referência e certificado reconhecido pelo MEC. Inscreva-se na Faculdade IDE.">
   <meta property="og:url" content="https://ead.faculdadeide.edu.br/">
@@ -31,9 +20,29 @@
   <meta name="twitter:title" content="Pós-Graduação EAD | Faculdade IDE — Aulas ao Vivo">
   <meta name="twitter:description" content="Pós-graduação e graduação EAD com aulas ao vivo, corpo docente de referência e certificado reconhecido pelo MEC.">
   <meta name="twitter:image" content="https://ead.faculdadeide.edu.br/assets/img/Tomografia-Computadorizada-e-Ressonancia-Magnetica-01.webp">
-  <link rel="icon" href="assets/img/FAV-ICON-3.svg" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="/assets/img/FAV-ICON-3.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/Gotham-Book.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/Gotham-Medium.woff2" crossorigin>
+  <!-- LCP: o banner do hero é fundo CSS; o preload por media faz o navegador achá-lo cedo -->
+  <link rel="preload" as="image" href="/assets/img/hero-banner-mobile-v3-720.webp" media="(max-width: 767px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/img/hero-banner-desktop-v3-1440.webp" media="(min-width: 768px) and (max-width: 1440px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/img/hero-banner-desktop-v3.webp" media="(min-width: 1441px)" fetchpriority="high">
+  <link rel="dns-prefetch" href="//d335luupugsy2.cloudfront.net">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/motion.css">
+  <link rel="stylesheet" href="/assets/css/home.css">
+  <link rel="stylesheet" href="/assets/css/rd-form.css">
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <link rel="preload" href="https://www.googletagmanager.com/gtm.js?id=GTM-WCSJXXTX" as="script" fetchpriority="high">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-WCSJXXTX');</script>
+  <!-- End Google Tag Manager -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -41,8 +50,10 @@
       {
         "@type": "EducationalOrganization",
         "@id": "https://ead.faculdadeide.edu.br/#organization",
-        "name": "Ead Faculdade IDE",
+        "name": "Faculdade IDE EAD",
+        "alternateName": ["Ead Faculdade IDE", "IDE Online", "Faculdade IDE"],
         "legalName": "Instituto de Desenvolvimento Educacional",
+        "taxID": "08.469.669/0001-39",
         "url": "https://ead.faculdadeide.edu.br/",
         "logo": "https://ead.faculdadeide.edu.br/assets/img/LOGO-IDE-ONLINE-02.svg",
         "description": "Pós-graduação e graduação EAD com aulas ao vivo e certificado reconhecido pelo MEC.",
@@ -57,6 +68,7 @@
         "sameAs": [
           "https://www.instagram.com/faculdadeide",
           "https://www.facebook.com/faculdadeide",
+          "https://www.youtube.com/c/FaculdadeIDE",
           "https://www.faculdadeide.edu.br"
         ]
       },
@@ -64,7 +76,7 @@
         "@type": "WebSite",
         "@id": "https://ead.faculdadeide.edu.br/#website",
         "url": "https://ead.faculdadeide.edu.br/",
-        "name": "Ead Faculdade IDE",
+        "name": "Faculdade IDE EAD",
         "publisher": { "@id": "https://ead.faculdadeide.edu.br/#organization" },
         "inLanguage": "pt-BR"
       },
@@ -81,26 +93,22 @@
     ]
   }
   </script>
-
-  <link rel="stylesheet" href="assets/css/tokens.css">
-  <link rel="stylesheet" href="assets/css/base.css">
-  <link rel="stylesheet" href="assets/css/components.css">
-  <link rel="stylesheet" href="assets/css/home.css">
-  <link rel="stylesheet" href="assets/css/rd-form.css">
-  <link rel="stylesheet" href="assets/css/motion.css">
-  <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
-<body class="site-layout">
+<body class="site-layout home-page">
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WCSJXXTX"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 
-  <!-- ================= HEADER ================= -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header" id="topo">
     <div class="container site-header__inner">
       <a class="site-header__logo" href="/" aria-label="Faculdade IDE EAD — início">
-        <img src="assets/img/LOGO-IDE-ONLINE-02.svg" width="229" height="88" alt="Faculdade IDE EAD">
+        <img src="/assets/img/LOGO-IDE-ONLINE-02.svg" width="96" height="37" alt="Faculdade IDE EAD">
       </a>
       <button
         type="button"
@@ -128,68 +136,66 @@
     </div>
   </header>
 
-  <main>
+  <main id="conteudo">
     <!-- ================= HERO ================= -->
-    <section class="hero" id="inscricao">
-      <div class="hero__shell">
-        <div class="container hero__inner">
-          <div class="hero__content">
-            <h1 class="hero__title">Preencha o formulário e aproveite condições especiais de lançamento.</h1>
-            <div class="hero__form">
-              <div role="main" id="home-site-ead-3e90cfebb8378f18fbf8"></div>
-            </div>
+    <section class="hero" id="inscricao" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__eyebrow" id="hero-title">Pós-graduação EAD com aulas ao vivo</h1>
+          <p class="hero__title">Preencha o formulário e aproveite condições especiais de lançamento.</p>
+          <div class="hero__form">
+            <div id="home-site-ead-3e90cfebb8378f18fbf8"></div>
           </div>
-          <a class="hero__scroll" href="#prox" aria-label="Ir para a próxima seção">
-            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M18.256 23.077 17.313 22.117 22.764 16.667H6.667v-1.334h16.097l-5.451-5.45.943-.96 7.077 7.077-7.078 7.077Z" fill="currentColor"/></svg>
-          </a>
         </div>
+        <a class="hero__scroll" href="#prox" aria-label="Ir para a próxima seção">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M18.256 23.077 17.313 22.117 22.764 16.667H6.667v-1.334h16.097l-5.451-5.45.943-.96 7.077 7.077-7.078 7.077Z" fill="currentColor"/></svg>
+        </a>
       </div>
     </section>
 
     <!-- ============ PORQUE ESCOLHER ============ -->
-    <section class="benefits" id="prox" aria-label="Porque escolher a Faculdade IDE">
+    <section class="benefits" id="prox" aria-labelledby="benefits-title">
       <div class="benefits__cell benefits__cell--white benefits__cell--title">
-        <h2 class="benefits__title">Porque escolher a Faculdade IDE?</h2>
+        <h2 class="benefits__title" id="benefits-title">Porque escolher a Faculdade IDE?</h2>
       </div>
-      <div class="benefits__cell benefits__cell--navy benefits__cell--feature benefits__cell--bg-praticas">
+      <div class="benefits__cell benefits__cell--navy benefits__cell--bg-praticas">
         <div class="benefits__feature">
-          <img class="benefits__feature-icon" src="assets/img/ICON-HOME-SUP-SALA-DE-AULA-01.svg" alt="">
+          <img class="benefits__feature-icon" src="/assets/img/ICON-HOME-SUP-SALA-DE-AULA-01.svg" width="48" height="48" alt="">
           <p class="benefits__text">Aprenda e interaja com profissionais de referência nacional e internacional, com aulas ao vivo.</p>
         </div>
       </div>
-      <div class="benefits__cell benefits__cell--teal benefits__cell--feature benefits__cell--bg-disciplinas">
+      <div class="benefits__cell benefits__cell--teal benefits__cell--bg-disciplinas">
         <div class="benefits__feature">
-          <img class="benefits__feature-icon" src="assets/img/ICON-HOME-SUP-QUALIDADE-03.svg" alt="">
+          <img class="benefits__feature-icon" src="/assets/img/ICON-HOME-SUP-QUALIDADE-03.svg" width="48" height="48" alt="">
           <p class="benefits__text">Estude com quem se dedica há 18 anos à formação de profissionais da saúde.</p>
         </div>
       </div>
-      <div class="benefits__cell benefits__cell--gray benefits__cell--feature benefits__cell--bg-novidades">
+      <div class="benefits__cell benefits__cell--gray benefits__cell--bg-novidades">
         <div class="benefits__feature">
-          <img class="benefits__feature-icon" src="assets/img/ICON-HOME-SUP-NUVEM-02.svg" alt="">
+          <img class="benefits__feature-icon" src="/assets/img/ICON-HOME-SUP-NUVEM-02.svg" width="48" height="48" alt="">
           <p class="benefits__text">Estude online, quando e onde quiser. Aulas ao vivo, com gravações disponíveis mesmo após o término do curso.</p>
         </div>
       </div>
     </section>
 
     <!-- ============ CATÁLOGO DE CURSOS ========= -->
-    <section class="catalog" id="cursos">
-      <div class="container catalog__layout">
-        <div class="catalog__intro">
-          <div class="catalog__banner">
-            <div class="catalog__slideshow" aria-hidden="true">
-              <span class="catalog__slide"></span>
-              <span class="catalog__slide"></span>
-              <span class="catalog__slide"></span>
-            </div>
-            <div class="catalog__head">
-              <h2 class="catalog__title">Encontre a formação certa para o seu futuro.</h2>
-              <p class="catalog__subtitle">Descubra graduações que mudaram o seu futuro e serão diferenciais para o mercado de trabalho.</p>
-            </div>
+    <section class="catalog" id="cursos" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="catalog__banner">
+          <div class="catalog__slideshow" aria-hidden="true">
+            <span class="catalog__slide"></span>
+            <span class="catalog__slide"></span>
+            <span class="catalog__slide"></span>
           </div>
+          <div class="catalog__head">
+            <h2 class="catalog__title" id="catalog-title">Encontre a formação certa para o seu futuro.</h2>
+            <p class="catalog__subtitle">Descubra graduações que mudaram o seu futuro e serão diferenciais para o mercado de trabalho.</p>
+          </div>
+        </div>
 
-          <form class="filters" aria-label="Filtrar cursos">
+        <form class="filters" aria-label="Filtrar cursos">
           <div class="field">
-            <label for="f-nivel">Você tem preferencia por:</label>
+            <label for="f-nivel">Você tem preferência por:</label>
             <select id="f-nivel">
               <option value="">Selecione o nível do curso</option>
             </select>
@@ -197,118 +203,133 @@
           <div class="field">
             <label for="f-area">Área de interesse:</label>
             <select id="f-area">
-              <option value="">Selecione uma área de interesse:</option>
+              <option value="">Selecione uma área de interesse</option>
             </select>
           </div>
           <div class="field">
-            <label for="f-status">Filtro de Status:</label>
+            <label for="f-status">Filtro de status:</label>
             <select id="f-status">
-              <option value="">Selecione o momento do curso:</option>
+              <option value="">Selecione o momento do curso</option>
             </select>
           </div>
         </form>
-        </div>
 
-        <div class="course-grid" id="courseGrid">
+        <div class="course-grid" id="courseGrid" aria-live="polite">
           <p class="course-grid__empty" hidden>Nenhum curso encontrado para os filtros selecionados.</p>
         </div>
+
+        <p class="catalog__more"><a class="link-arrow" href="/paginas-de-cursos">Ver todos os cursos <span aria-hidden="true">→</span></a></p>
       </div>
     </section>
 
     <!-- ============== DEPOIMENTOS ============== -->
-    <section class="testimonials">
+    <section class="testimonials" aria-labelledby="testimonials-title">
       <div class="container">
-        <div class="testimonials__head">
-          <h2>Depoimento de alunos</h2>
+        <div class="section-head section-head--center">
+          <h2 id="testimonials-title">Depoimento de alunos</h2>
         </div>
         <div class="testimonials__layout">
-          <aside class="reviews-summary">
+          <aside class="reviews-summary" aria-label="Avaliações no Google">
             <p class="reviews-summary__name">Faculdade IDE</p>
-            <span class="stars" aria-label="5 de 5 estrelas">
-              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg>
-              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg>
-              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg>
-              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg>
-              <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg>
+            <span class="stars" role="img" aria-label="5 de 5 estrelas">
+              <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
             </span>
             <p class="reviews-summary__count">104 avaliações</p>
-            <svg class="google-g" viewBox="0 0 48 48" aria-label="Google"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34A21.99 21.99 0 0 0 2 24c0 3.55.85 6.91 2.34 9.88l7.35-5.7z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z"/></svg>
+            <svg class="google-g" viewBox="0 0 48 48" role="img" aria-label="Google"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34A21.99 21.99 0 0 0 2 24c0 3.55.85 6.91 2.34 9.88l7.35-5.7z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z"/></svg>
           </aside>
 
           <div class="reviews-scroller">
-            <button class="reviews-nav reviews-nav--prev" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
-            <div class="reviews-track" id="reviewsTrack">
+            <button type="button" class="reviews-nav reviews-nav--prev" aria-label="Depoimentos anteriores" aria-controls="reviewsTrack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+            <div class="reviews-track" id="reviewsTrack" tabindex="0" aria-label="Depoimentos de alunos no Google">
               <article class="review-card">
                 <div class="review-card__head">
-                  <span class="review-avatar">T</span>
-                  <div><p class="review-card__name">Tania Maria Teixeira Diniz</p><span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg></span></div>
+                  <span class="review-avatar" aria-hidden="true">T</span>
+                  <div>
+                    <h3 class="review-card__name">Tania Maria Teixeira Diniz</h3>
+                    <span class="stars" role="img" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+                  </div>
                 </div>
                 <p class="review-card__text">Me sinto grata por iniciar minha pós-graduação na IDE. Professores e infraestrutura excelentes! ❤️</p>
               </article>
               <article class="review-card">
                 <div class="review-card__head">
-                  <span class="review-avatar">N</span>
-                  <div><p class="review-card__name">Narciso Pereira</p><span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg></span></div>
+                  <span class="review-avatar" aria-hidden="true">N</span>
+                  <div>
+                    <h3 class="review-card__name">Narciso Pereira</h3>
+                    <span class="stars" role="img" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+                  </div>
                 </div>
                 <p class="review-card__text">Estive já em eventos deles, os assuntos e professores incríveis, com aulas práticas e tudo mais. Muito bom!</p>
               </article>
               <article class="review-card">
                 <div class="review-card__head">
-                  <span class="review-avatar">X</span>
-                  <div><p class="review-card__name">Ximene Simplício</p><span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg></span></div>
+                  <span class="review-avatar" aria-hidden="true">X</span>
+                  <div>
+                    <h3 class="review-card__name">Ximene Simplício</h3>
+                    <span class="stars" role="img" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+                  </div>
                 </div>
                 <p class="review-card__text">Minha experiência na pós-graduação tem sido bastante gratificante, não só pelo conteúdo do curso, mas também pela estrutura e ambiente oferecidos pela faculdade.</p>
               </article>
               <article class="review-card">
                 <div class="review-card__head">
-                  <span class="review-avatar">G</span>
-                  <div><p class="review-card__name">Gustavo Gomes</p><span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg></span></div>
+                  <span class="review-avatar" aria-hidden="true">G</span>
+                  <div>
+                    <h3 class="review-card__name">Gustavo Gomes</h3>
+                    <span class="stars" role="img" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+                  </div>
                 </div>
                 <p class="review-card__text">A Faculdade IDE é um excelente lugar pra quem procura se especializar e alcançar grandes feitos. Estou na minha segunda pós-graduação na instituição.</p>
               </article>
               <article class="review-card">
                 <div class="review-card__head">
-                  <span class="review-avatar">D</span>
-                  <div><p class="review-card__name">Danilo de Souza</p><span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg></span></div>
+                  <span class="review-avatar" aria-hidden="true">D</span>
+                  <div>
+                    <h3 class="review-card__name">Danilo de Souza</h3>
+                    <span class="stars" role="img" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+                  </div>
                 </div>
                 <p class="review-card__text">Pós maravilhosa e com os melhores professores. Venha simbora fazer sua pós na melhor faculdade de Pernambuco!</p>
               </article>
               <article class="review-card">
                 <div class="review-card__head">
-                  <span class="review-avatar">A</span>
-                  <div><p class="review-card__name">Allyson José</p><span class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.26L21.5 9.2l-5 4.6 1.4 6.7L12 17.1 6.1 20.5l1.4-6.7-5-4.6 6.6-.94z"/></svg></span></div>
+                  <span class="review-avatar" aria-hidden="true">A</span>
+                  <div>
+                    <h3 class="review-card__name">Allyson José</h3>
+                    <span class="stars" role="img" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+                  </div>
                 </div>
                 <p class="review-card__text">Ótimo atendimento e com professores excelentes, tudo muito bem organizado e limpo. Nota 💯</p>
               </article>
             </div>
-            <button class="reviews-nav reviews-nav--next" aria-label="Próximo"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
+            <button type="button" class="reviews-nav reviews-nav--next" aria-label="Próximos depoimentos" aria-controls="reviewsTrack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =============== NEWSLETTER ============== -->
-    <section class="newsletter">
-      <div class="container newsletter__wrap">
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <div class="container">
         <div class="newsletter__card">
           <div class="newsletter__media">
-            <img src="assets/img/Novidades-1.webp" alt="" loading="lazy">
+            <img src="/assets/img/Novidades-1-640.webp" srcset="/assets/img/Novidades-1-640.webp 640w, /assets/img/Novidades-1.webp 1436w" sizes="(max-width: 767px) 100vw, 544px" width="640" height="640" alt="" loading="lazy" decoding="async">
           </div>
           <div class="newsletter__content">
-            <img class="newsletter__logo" src="assets/img/LOGO-IDE-ONLINE-02.svg" width="98" height="38" alt="Faculdade IDE EAD">
-            <h2 class="newsletter__title">Receba nossa newsletter</h2>
+            <img class="newsletter__logo" src="/assets/img/LOGO-IDE-ONLINE-02.svg" width="88" height="34" alt="" loading="lazy">
+            <h2 class="newsletter__title" id="newsletter-title">Receba nossa newsletter</h2>
             <p class="newsletter__sub">Cadastre seu e-mail para receber informativos e novidades sobre a faculdade e sobre os cursos.</p>
             <form class="newsletter-form lead-form" data-stub>
               <div class="field">
-                <label for="nl-nome">NOME</label>
-                <input id="nl-nome" type="text" name="nome" placeholder="Seu nome e sobrenome">
+                <label for="nl-nome">Nome</label>
+                <input id="nl-nome" type="text" name="nome" placeholder="Seu nome e sobrenome" autocomplete="name">
               </div>
               <div class="field">
-                <label for="nl-email">E-MAIL <span class="newsletter-form__required" aria-hidden="true">*</span></label>
-                <input id="nl-email" type="email" name="email" placeholder="Seu melhor e-mail" required>
+                <label for="nl-email">E-mail <span class="newsletter-form__required" aria-hidden="true">*</span></label>
+                <input id="nl-email" type="email" name="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
               </div>
-              <button type="submit" class="newsletter-form__submit" aria-label="Cadastrar">
-                <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M18.256 23.077 17.313 22.117 22.764 16.667H6.667v-1.334h16.097l-5.451-5.45.943-.96 7.077 7.077-7.078 7.077Z" fill="#fff"/></svg>
+              <button type="submit" class="btn-arrow newsletter-form__submit" aria-label="Cadastrar">
+                <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M18.256 23.077 17.313 22.117 22.764 16.667H6.667v-1.334h16.097l-5.451-5.45.943-.96 7.077 7.077-7.078 7.077Z" fill="currentColor"/></svg>
               </button>
               <p class="form-msg" role="status" aria-live="polite"></p>
             </form>
@@ -323,13 +344,13 @@
     <div class="container site-footer__grid">
       <div class="site-footer__col">
         <div class="site-footer__brand">
-          <img class="site-footer__logo" src="assets/img/LOGO-IDE-ONLINE-02.svg" alt="Faculdade IDE EAD">
+          <img class="site-footer__logo" src="/assets/img/LOGO-IDE-ONLINE-02.svg" width="88" height="34" alt="Faculdade IDE EAD" loading="lazy">
           <a class="site-footer__emec-logo" href="https://emec.mec.gov.br/" target="_blank" rel="noopener noreferrer">
-            <img src="assets/img/e-mec.webp" alt="e-MEC — consulte o cadastro da instituição no Sistema e-MEC" width="110" height="32" loading="lazy">
+            <img src="/assets/img/e-mec.webp" alt="e-MEC — consulte o cadastro da instituição no Sistema e-MEC" width="104" height="30" loading="lazy">
           </a>
         </div>
         <div class="site-footer__block">
-          <h3>Políticas</h3>
+          <h2>Políticas</h2>
           <ul>
             <li><a href="/termos-de-uso">Termos de uso</a></li>
             <li><a href="/politica-de-privacidade">Política de privacidade</a></li>
@@ -338,7 +359,7 @@
       </div>
       <div class="site-footer__col site-footer__col--stack-sm">
         <div class="site-footer__block">
-          <h3>Institucional</h3>
+          <h2>Institucional</h2>
           <ul>
             <li><a href="https://www.faculdadeide.edu.br/quem-somos" target="_blank" rel="noopener noreferrer">Quem somos</a></li>
             <li><a href="https://www.faculdadeide.edu.br/biblioteca" target="_blank" rel="noopener noreferrer">Biblioteca</a></li>
@@ -352,15 +373,15 @@
       </div>
       <div class="site-footer__col">
         <div class="site-footer__block site-footer__block--tight">
-          <h3>Nossos escritórios</h3>
-          <p>Sede: Av. Antônio de Goes, 742<br>Recife/PE</p>
+          <h2>Nossos escritórios</h2>
+          <address>Sede: Av. Antônio de Goes, 742<br>Recife/PE</address>
         </div>
         <div class="site-footer__block site-footer__block--tight">
-          <h3>Contatos</h3>
+          <h2>Contatos</h2>
           <p class="site-footer__phone"><a href="https://wa.me/5571991082998" target="_blank" rel="noopener noreferrer">WhatsApp: (81) 99108-2998</a></p>
         </div>
         <div class="site-footer__block">
-          <h3>Redes sociais</h3>
+          <h2>Redes sociais</h2>
           <div class="social"><a href="https://www.instagram.com/faculdadeide" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C8.74 0 8.333.015 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.74 0 12c0 3.26.015 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.facebook.com/faculdadeide" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.youtube.com/c/FaculdadeIDE" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div>
         </div>
       </div>
@@ -369,20 +390,20 @@
     <div class="container site-footer__bottom">
       <p>© Faculdade IDE | Mude O Seu Mundo! <span data-footer-year>2026</span> • Todos os direitos reservados<br>CNPJ: 08.469.669/0001-39 — Instituto de Desenvolvimento Educacional</p>
       <script>(function(){var y=document.querySelector("[data-footer-year]");if(y)y.textContent=String(new Date().getFullYear());})();</script>
-      <a class="dev-by" href="https://wa.me/5571991065853?text=Eu%20quero%20um%20site%20para%20minha%20empresa!" target="_blank" rel="noopener noreferrer">Desenvolvido por: <img src="assets/img/Nous-Dynamics-Favicon-01.svg" alt="Nous Dynamics"></a>
+      <a class="dev-by" href="https://wa.me/5571991065853?text=Eu%20quero%20um%20site%20para%20minha%20empresa!" target="_blank" rel="noopener noreferrer">Desenvolvido por: <img src="/assets/img/Nous-Dynamics-Favicon-01.svg" width="32" height="32" alt="Nous Dynamics" loading="lazy"></a>
     </div>
   </footer>
 
-  <script src="assets/js/site-header-offset.js" defer></script>
-  <script src="assets/js/tracking.js" defer></script>
-  <script src="assets/js/site-nav.js" defer></script>
-  <script src="assets/js/site-smooth-scroll.js" defer></script>
-  <script src="assets/js/motion.js" defer></script>
-  <script src="assets/js/catalog.js" defer></script>
-  <script src="assets/js/course-filter.js" defer></script>
-  <script src="assets/js/form-stub.js" defer></script>
-  <script src="assets/js/testimonials.js" defer></script>
+  <script src="/assets/js/site-header-offset.js" defer></script>
+  <script src="/assets/js/tracking.js" defer></script>
+  <script src="/assets/js/site-nav.js" defer></script>
+  <script src="/assets/js/site-smooth-scroll.js" defer></script>
+  <script src="/assets/js/motion.js" defer></script>
+  <script src="/assets/js/catalog.js" defer></script>
+  <script src="/assets/js/course-filter.js" defer></script>
+  <script src="/assets/js/form-stub.js" defer></script>
+  <script src="/assets/js/testimonials.js" defer></script>
   <script src="https://d335luupugsy2.cloudfront.net/js/rdstation-forms/stable/rdstation-forms.min.js" defer></script>
-  <script src="assets/js/rd-form-home.js" defer></script>
+  <script src="/assets/js/rd-form-home.js" defer></script>
 </body>
 </html>

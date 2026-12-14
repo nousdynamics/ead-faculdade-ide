@@ -5,7 +5,7 @@
 
 .hero__form,
 #home-site-ead-3e90cfebb8378f18fbf8 {
-  width: var(--form-width);
+  width: 100%;
   max-width: var(--form-width);
   margin: 0;
   text-align: left;
@@ -62,10 +62,10 @@
 #rd-form-mo0jfhob label {
   color: var(--color-primary) !important;
   font-family: var(--font-body) !important;
-  font-size: 13px !important;
-  font-weight: var(--fw-body) !important;
-  line-height: 1.35 !important;
-  margin-bottom: 6px !important;
+  font-size: var(--fs-xs) !important;
+  font-weight: var(--fw-medium) !important;
+  line-height: var(--lh-xs) !important;
+  margin-bottom: var(--s-1) !important;
   display: inline-block !important;
   text-shadow: none !important;
 }
@@ -77,15 +77,15 @@
 #rd-form-mo0jfhob input[type="tel"],
 #rd-form-mo0jfhob select {
   background-color: rgba(255, 255, 255, 0.95) !important;
-  border: 1.5px solid rgba(43, 50, 92, 0.12) !important;
-  border-radius: 12px !important;
-  box-shadow: 0 4px 16px rgba(43, 50, 92, 0.14) !important;
+  border: 1px solid rgba(43, 50, 92, 0.16) !important;
+  border-radius: var(--r-1) !important;
+  box-shadow: 0 8px 16px rgba(43, 50, 92, 0.08) !important;
   color: var(--color-primary) !important;
   font-family: var(--font-body) !important;
-  font-size: 15px !important;
-  font-weight: var(--fw-body) !important;
-  height: 48px !important;
-  padding: 0 16px !important;
+  font-size: var(--fs-sm) !important;
+  font-weight: var(--fw-book) !important;
+  height: var(--btn-h-md) !important;
+  padding: 0 var(--s-2) !important;
   width: 100% !important;
   transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease !important;
   -webkit-appearance: none !important;
@@ -109,26 +109,24 @@
 #rd-form-mo0jfhob input:focus,
 #rd-form-mo0jfhob select:focus {
   border-color: var(--color-accent) !important;
-  box-shadow:
-    0 0 0 3px rgba(19, 166, 180, 0.22),
-    0 6px 20px rgba(43, 50, 92, 0.16) !important;
+  box-shadow: 0 0 0 4px rgba(19, 166, 180, 0.2) !important;
   outline: none !important;
   background-color: #ffffff !important;
 }
 
 #rd-form-mo0jfhob .bricks-form__field {
-  margin-bottom: 14px !important;
+  margin-bottom: var(--s-2) !important;
 }
 
 /* Select2 / dropdown de área */
 #rd-form-mo0jfhob .select2-container .select2-choice {
   background: rgba(255, 255, 255, 0.95) !important;
-  border: 1.5px solid rgba(43, 50, 92, 0.12) !important;
-  border-radius: 12px !important;
-  box-shadow: 0 4px 16px rgba(43, 50, 92, 0.14) !important;
+  border: 1px solid rgba(43, 50, 92, 0.16) !important;
+  border-radius: var(--r-1) !important;
+  box-shadow: 0 8px 16px rgba(43, 50, 92, 0.08) !important;
   color: var(--color-primary) !important;
-  height: 46px !important;
-  line-height: 46px !important;
+  height: var(--btn-h-md) !important;
+  line-height: var(--btn-h-md) !important;
 }
 
 #rd-form-mo0jfhob .select2-container .select2-chosen {
@@ -144,8 +142,8 @@
 #rd-text-mo0jfhof p span {
   color: rgba(43, 50, 92, 0.72) !important;
   font-family: var(--font-body) !important;
-  font-size: 12px !important;
-  line-height: 1.55 !important;
+  font-size: var(--fs-xs) !important;
+  line-height: var(--lh-xs) !important;
   text-shadow: none !important;
 }
 
@@ -164,17 +162,18 @@
 
 /* Botão CTA */
 #rd-button-mo0jfhoe.bricks--component-button {
-  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-deep) 100%) !important;
+  background: var(--color-accent-deep) !important;
   border: none !important;
-  border-radius: 12px !important;
-  box-shadow: 0 8px 22px rgba(19, 166, 180, 0.35) !important;
+  border-radius: var(--r-1) !important;
+  box-shadow: 0 8px 24px rgba(11, 126, 138, 0.32) !important;
   color: #ffffff !important;
   font-family: var(--font-body) !important;
-  font-size: 15px !important;
-  font-weight: var(--fw-bold) !important;
-  letter-spacing: 0.02em !important;
-  height: 50px !important;
-  margin-top: 16px !important;
+  font-size: var(--fs-xs) !important;
+  font-weight: var(--fw-medium) !important;
+  letter-spacing: var(--tracking-caps) !important;
+  text-transform: uppercase !important;
+  height: var(--btn-h-lg) !important;
+  margin-top: var(--s-1) !important;
   width: 100% !important;
   max-width: var(--form-width) !important;
   cursor: pointer !important;
@@ -185,8 +184,8 @@
 }
 
 #rd-button-mo0jfhoe.bricks--component-button:hover {
-  background: linear-gradient(135deg, #18b8c6 0%, var(--color-accent) 100%) !important;
-  box-shadow: 0 12px 28px rgba(19, 166, 180, 0.45) !important;
+  background: var(--color-primary) !important;
+  box-shadow: 0 8px 24px rgba(43, 50, 92, 0.32) !important;
   color: #ffffff !important;
   transform: translateY(-1px) !important;
   filter: brightness(1.04);
@@ -194,7 +193,7 @@
 
 #rd-button-mo0jfhoe.bricks--component-button:active {
   transform: translateY(0) !important;
-  box-shadow: 0 4px 14px rgba(19, 166, 180, 0.3) !important;
+  box-shadow: 0 4px 16px rgba(11, 126, 138, 0.24) !important;
   filter: brightness(0.98);
 }
 
@@ -204,6 +203,16 @@
 }
 
 @media (max-width: 767px) {
+  /* 16px nos campos: o iOS não dá zoom ao focar */
+  #rd-form-mo0jfhob .bricks-form__input,
+  #rd-form-mo0jfhob input[type="text"],
+  #rd-form-mo0jfhob input[type="email"],
+  #rd-form-mo0jfhob input[type="tel"],
+  #rd-form-mo0jfhob select {
+    height: var(--btn-h-lg) !important;
+    font-size: var(--fs-md) !important;
+  }
+
   .hero__form,
   #home-site-ead-3e90cfebb8378f18fbf8,
   #rd-section-mo0jfho4,

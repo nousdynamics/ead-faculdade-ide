@@ -15,7 +15,7 @@
     "click",
     function (event) {
       var el = event.target.closest(
-        "a.site-header__cta, .course-investment__cta, [data-open-investment-modal], [data-open-guide-modal], .elementor-button[href]",
+        "a.site-header__cta, .course-hero__cta, .course-investment__cta, [data-open-investment-modal], [data-open-guide-modal]",
       );
       if (!el) return;
 

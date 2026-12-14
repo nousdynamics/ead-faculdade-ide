@@ -7,7 +7,8 @@
 
   function step() {
     var card = track.querySelector('.review-card');
-    return card ? card.getBoundingClientRect().width + 20 : 320;
+    var gap = parseFloat(getComputedStyle(track).columnGap) || 16;
+    return card ? card.getBoundingClientRect().width + gap : 304;
   }
   if (prev) prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
   if (next) next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
