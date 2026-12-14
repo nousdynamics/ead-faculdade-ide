@@ -22,6 +22,10 @@
       "destination": "/api/handler?path=sitemap"
     },
     {
+      "source": "/llms.txt",
+      "destination": "/api/handler?path=llms"
+    },
+    {
       "source": "/paginas-de-cursos",
       "destination": "/api/handler?path=catalog-page"
     },

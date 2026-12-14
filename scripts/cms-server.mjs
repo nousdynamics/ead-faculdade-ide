@@ -18,6 +18,8 @@ import { handleMediaFileRequest } from "../lib/media-files.js";
 import { handleGuideLeadRequest, submitGuideLead } from "../lib/guide-leads.js";
 import { publishCoursePages, handleCoursePageRequest } from "../lib/course-pages.js";
 import { buildCatalogPayload } from "../lib/catalog.js";
+import { buildLlmsTxt } from "../lib/llms.js";
+import { readAllCollections } from "../lib/cms.js";
 import { handleCatalogPageRequest } from "../lib/catalog-pages.js";
 import { loadProjectEnv } from "./load-env.mjs";
 
@@ -432,6 +434,16 @@ const server = createServer(async (req, res) => {
       const body = await readBody(req);
       const result = await submitGuideLead(guideLeadMatch[1], body);
       return send(res, result.status, result.body);
+    } catch (err) {
+      return send(res, err.status || 500, { error: err.message });
+    }
+  }
+
+  if (url.pathname === "/llms.txt" && req.method === "GET") {
+    try {
+      const body = buildLlmsTxt(await readAllCollections());
+      res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" });
+      return res.end(body);
     } catch (err) {
       return send(res, err.status || 500, { error: err.message });
     }

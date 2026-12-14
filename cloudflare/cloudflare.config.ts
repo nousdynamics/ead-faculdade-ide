@@ -24,6 +24,7 @@ export default defineConfig(({ mode }) => {
           "/paginas-de-cursos/*",
           "/cadastro",
           "/sitemap.xml",
+          "/llms.txt",
         ],
       },
       // Honra o s-maxage que as páginas já enviam: o D1 fica fora do Brasil.

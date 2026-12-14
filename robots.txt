@@ -1,17 +1,27 @@
+# EAD Faculdade IDE
+# Buscadores e assistentes de IA podem ler todo o conteúdo público.
+# /api/media/ fica liberado: são as imagens dos cursos (capas, professores).
+
 User-agent: *
-Allow: /
-Disallow: /admin/
-Disallow: /data/
-Disallow: /api/
-Disallow: /scripts/
-
+User-agent: Googlebot
+User-agent: Bingbot
 User-agent: GPTBot
-Allow: /
-Disallow: /admin/
-Disallow: /data/
-
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
 User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
 Allow: /
+Allow: /api/media/
 Disallow: /admin/
+Disallow: /api/
+Disallow: /cadastro
+Disallow: /data/
+Disallow: /scripts/
 
 Sitemap: https://ead.faculdadeide.edu.br/sitemap.xml
