@@ -92,4 +92,60 @@
   /* Mobile — aplicados em @media em base.css / responsive.css */
   --container-pad-mobile: 16px;
   --site-header-offset-mobile: 64px;
+
+  /* ============================================================
+     Sistema do site público (2026-12) — grade de 8px.
+     Os tokens acima ficam como estão porque o admin depende deles.
+     ============================================================ */
+
+  /* Espaço: só múltiplos de 8 */
+  --s-1: 8px;
+  --s-2: 16px;
+  --s-3: 24px;
+  --s-4: 32px;
+  --s-5: 40px;
+  --s-6: 48px;
+  --s-7: 56px;
+  --s-8: 64px;
+  --s-10: 80px;
+  --s-12: 96px;
+
+  /* Tipo: tamanho / altura de linha (altura sempre múltiplo de 8) */
+  --fs-xs: 12px;  --lh-xs: 16px;
+  --fs-sm: 14px;  --lh-sm: 24px;   /* corpo */
+  --fs-md: 16px;  --lh-md: 24px;
+  --fs-lg: 20px;  --lh-lg: 24px;   /* h3 */
+  --fs-xl: 24px;  --lh-xl: 32px;   /* h2 */
+  --fs-2xl: 32px; --lh-2xl: 40px;  /* h1 */
+  --fs-3xl: 40px; --lh-3xl: 48px;  /* números de destaque */
+  --tracking-caps: 0.04em;
+
+  /* Controles */
+  --btn-h-sm: 32px;
+  --btn-h-md: 40px;
+  --btn-h-lg: 48px;
+  --field-h: 40px;
+  --icon-sm: 16px;
+  --icon-md: 24px;
+  --icon-lg: 32px;
+  --icon-xl: 40px;
+
+  /* Raio */
+  --r-1: 8px;
+  --r-2: 16px;
+  --r-3: 24px;
+  --r-pill: 999px;
+
+  /* Layout */
+  --page-max: 1200px;
+  --gutter: 32px;          /* 24 no tablet, 16 no mobile (components.css) */
+  --section-y: 64px;       /* 56 no tablet, 48 no mobile */
+  --header-h: 72px;        /* 64 no mobile */
+  --measure: 64ch;         /* largura máxima de texto corrido */
+
+  /* Cor de texto teal com contraste AA sobre branco (4.8:1). O teal da marca
+     (#13A6B4, 2.9:1) fica para fundos, bordas e ícones. */
+  --color-accent-text: #0b7e8a;
+  --color-line: #e3e8ee;
+  --color-soft: #f4f6f9;
 }

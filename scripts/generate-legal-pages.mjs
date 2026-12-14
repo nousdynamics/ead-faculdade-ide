@@ -7,12 +7,11 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
+  renderDocumentHead,
   renderFooter,
   renderGtmBody,
-  renderGtmHead,
   renderHeader,
   renderSiteLayoutScripts,
-  renderSiteMotionStyles,
 } from "../lib/site-layout.js";
 
 const SITE_URL = "https://ead.faculdadeide.edu.br";
@@ -96,53 +95,39 @@ function renderSections(sections) {
     .join("\n");
 }
 
-function renderLegalPage({ title, heading, description, path, sections }) {
+/** `updated`: data da última mudança de conteúdo — não a data em que o script rodou. */
+function renderLegalPage({ title, heading, description, path, sections, updated }) {
   const base = "/";
   const pageUrl = `${SITE_URL}${path}`;
-  const updated = new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Início", item: `${SITE_URL}/` },
+      { "@type": "ListItem", position: 2, name: heading, item: pageUrl },
+    ],
+  };
 
   return `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  ${renderGtmHead()}
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${title}</title>
-  <meta name="description" content="${description}">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="${pageUrl}">
-  <link rel="icon" href="/assets/img/FAV-ICON-3.svg" sizes="any">
-  <link rel="stylesheet" href="/assets/css/tokens.css">
-  <link rel="stylesheet" href="/assets/css/base.css">
-  <link rel="stylesheet" href="/assets/css/components.css">
-  <link rel="stylesheet" href="/assets/css/responsive.css">
-  ${renderSiteMotionStyles({ base })}
-  <style>
-    .legal-page { flex: 1 0 auto; padding: calc(var(--site-header-offset) + var(--space-lg)) 0 var(--space-xl); }
-    .legal-page__inner { max-width: 820px; margin: 0 auto; padding: 0 var(--container-pad); }
-    .legal-page h1 { color: var(--color-primary); font-size: clamp(1.75rem, 4vw, 2.5rem); margin: 0 0 .5rem; }
-    .legal-page__updated { color: var(--color-muted); font-size: .875rem; margin: 0 0 var(--space-lg); }
-    .legal-page__section { margin-bottom: var(--space-md); }
-    .legal-page__section h2 { color: var(--color-primary); font-size: 1.15rem; margin: 0 0 .5rem; }
-    .legal-page__section p { color: var(--color-text-body); line-height: 1.7; margin: 0 0 .75rem; }
-    .legal-page__section a { color: var(--color-accent-deep); }
-  </style>
+  ${renderDocumentHead({ title, description, canonical: pageUrl, robots: "index, follow", jsonLd: breadcrumb, base })}
 </head>
 <body class="site-layout">
   ${renderGtmBody()}
   ${renderHeader({ base, ctaHref: "/paginas-de-cursos" })}
-  <main class="legal-page">
-    <div class="legal-page__inner">
-      <h1>${heading}</h1>
-      <p class="legal-page__updated">Última atualização: ${updated}</p>
+  <main id="conteudo" class="simple-page legal-page">
+    <nav class="breadcrumb" aria-label="Você está em">
+      <ol><li><a href="/">Início</a></li><li aria-current="page">${heading}</li></ol>
+    </nav>
+    <h1>${heading}</h1>
+    <p class="legal-page__updated">Última atualização: ${updated}</p>
 ${renderSections(sections)}
-    </div>
   </main>
   ${renderFooter({ base })}
   ${renderSiteLayoutScripts({ base })}
 </body>
-</html>
-`;
+</html>`;
 }
 
 const PAGES = [
@@ -154,6 +139,7 @@ const PAGES = [
       description: "Termos de uso do site EAD da Faculdade IDE — condições de navegação, inscrições e propriedade intelectual.",
       path: "/termos-de-uso",
       sections: TERMS_SECTIONS,
+      updated: "15 de julho de 2026",
     }),
   },
   {
@@ -164,6 +150,7 @@ const PAGES = [
       description: "Política de privacidade da Faculdade IDE — como coletamos, usamos e protegemos seus dados pessoais (LGPD).",
       path: "/politica-de-privacidade",
       sections: PRIVACY_SECTIONS,
+      updated: "5 de novembro de 2026",
     }),
   },
 ];
