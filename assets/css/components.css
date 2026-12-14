@@ -7,6 +7,8 @@
 
 /* ===================== BASE DO SITE ===================== */
 body.site-layout {
+  /* só no site público (o admin segue com #6b7280): 4.8:1 até sobre --color-soft */
+  --color-muted: #656c7a;
   min-height: 100vh;
   display: flex;
   flex-direction: column;

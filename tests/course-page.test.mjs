@@ -100,3 +100,14 @@ test("texto do CMS é escapado em texto e atributos", () => {
   assert.doesNotMatch(html, /onerror="alert/);
   assert.match(html, /Curso &quot;X&quot; &lt;b&gt;Y&lt;\/b&gt;/);
 });
+
+test("link do CMS com javascript: não vira href", async () => {
+  const { safeHref } = await import("../lib/site-layout.js");
+  assert.equal(safeHref("javascript:alert(1)", "#x"), "#x");
+  assert.equal(safeHref(" JaVaScRiPt:alert(1)", "#x"), "#x");
+  assert.equal(safeHref("data:text/html,oi", "#x"), "#x");
+  assert.equal(safeHref("https://inscricao.faculdadeide.edu.br/?a=1&b=2"), "https://inscricao.faculdadeide.edu.br/?a=1&b=2");
+  assert.equal(safeHref("/paginas-de-cursos"), "/paginas-de-cursos");
+  assert.equal(safeHref("#investimento"), "#investimento");
+  assert.equal(safeHref("", "#y"), "#y");
+});
